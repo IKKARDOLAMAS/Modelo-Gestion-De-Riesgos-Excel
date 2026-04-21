@@ -1,0 +1,4 @@
+ID;Activo;Vulnerabilidad;Probabilidad;Impacto;Nivel de Riesgo;Prioridad;Mitigacion
+1;Portatil Win10; Puerto 445 (SMB) Abierto;5;5;25;CRÍTICA;Cerrar el puerto o mitigar con Firewall
+2;Servidor Kali;SSH en puerto 22 por defecto;4;5;20;CRÍTICA;Cambiar puerto 2222
+3;Red Local;Trafico HTTP sin cifrar (MITM);3;4;12;MEDIA;Implementar HTTPS/Certificado TLS
